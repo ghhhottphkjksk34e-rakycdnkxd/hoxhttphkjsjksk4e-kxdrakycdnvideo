@@ -1,0 +1,42 @@
+{
+  "actualizado": "2026-12-19T20:49:00.480Z",
+  "copias": [
+    {
+      "id": "497646",
+      "mirrors": {
+        "filemoon": {
+          "status": "pending",
+          "remoteId": "2878737d-f664-4281-a96e-05b955847b42",
+          "attempts": 1,
+          "updatedAt": "2026-12-19T20:46:23.224Z",
+          "sourceHash": "f36815546d823310"
+        }
+      }
+    },
+    {
+      "id": "5642561",
+      "mirrors": {
+        "filemoon": {
+          "status": "pending",
+          "remoteId": "da115545-e49c-4991-a26d-c15de92d7f34",
+          "attempts": 1,
+          "updatedAt": "2026-12-19T20:46:23.905Z",
+          "sourceHash": "38f06e05d982956a"
+        }
+      }
+    },
+    {
+      "id": "6690332",
+      "mirrors": {
+        "filemoon": {
+          "status": "error",
+          "error": "Filemoon respondió HTTP 422: This request would exceed your remote upload queue limit. al gestionar la copia de respaldo",
+          "attempts": 2,
+          "updatedAt": "2026-12-19T20:46:24.589Z",
+          "sourceHash": "71b0d81d681e4b97"
+        }
+      }
+    }
+  ],
+  "limpieza": []
+}
