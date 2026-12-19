@@ -171,11 +171,13 @@
     "created_at": "2026-03-25T19:18:42.692Z",
     "mirrors": {
       "filemoon": {
-        "status": "pending",
+        "status": "ready",
         "remoteId": "db0c5f8d-238f-4a09-bb1d-b61a85af4d16",
         "attempts": 0,
-        "updatedAt": "2026-12-19T20:55:21.903Z",
-        "sourceHash": "c5bb44fc0eddec02"
+        "updatedAt": "2026-12-19T21:13:08.665Z",
+        "sourceHash": "c5bb44fc0eddec02",
+        "fileId": "LJlGnp9v315w",
+        "embed": "https://filemoon.org/LJlGnp9v315w/embed"
       }
     }
   },
@@ -195,11 +197,13 @@
     "created_at": "2026-03-25T19:19:07.069Z",
     "mirrors": {
       "filemoon": {
-        "status": "pending",
+        "status": "ready",
         "remoteId": "439b11f0-166d-4815-be4d-1ebaa9b43651",
         "attempts": 0,
-        "updatedAt": "2026-12-19T20:55:22.576Z",
-        "sourceHash": "bc48247ba6ed8c1f"
+        "updatedAt": "2026-12-19T21:13:10.865Z",
+        "sourceHash": "bc48247ba6ed8c1f",
+        "fileId": "wgWGqkxQ34oy",
+        "embed": "https://filemoon.org/wgWGqkxQ34oy/embed"
       }
     }
   },
