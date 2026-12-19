@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T23:11:56.082Z",
+  "actualizado": "2026-12-19T23:38:07.614Z",
   "copias": [
     {
       "id": "497646",
@@ -290,11 +290,13 @@
           "embed": "https://filemoon.org/gXeGOMrk3Aa7/embed"
         },
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "C4Zni3hePX0",
           "attempts": 0,
-          "updatedAt": "2026-12-19T22:20:22.784Z",
-          "sourceHash": "5ccbb5d99b25c3e7"
+          "updatedAt": "2026-12-19T23:11:56.039Z",
+          "sourceHash": "5ccbb5d99b25c3e7",
+          "fileId": "ZPbKAP8JZMhoQY",
+          "embed": "https://streamtape.com/e/ZPbKAP8JZMhoQY/"
         }
       }
     },
@@ -311,11 +313,13 @@
           "embed": "https://filemoon.org/Z9dzBwKxGk1b/embed"
         },
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "Kb8GXRnjib4",
           "attempts": 0,
-          "updatedAt": "2026-12-19T22:20:23.297Z",
-          "sourceHash": "b18cb5771ecf0e18"
+          "updatedAt": "2026-12-19T23:11:58.112Z",
+          "sourceHash": "b18cb5771ecf0e18",
+          "fileId": "LYvegMDbOdfRlWA",
+          "embed": "https://streamtape.com/e/LYvegMDbOdfRlWA/"
         }
       }
     },
@@ -358,6 +362,44 @@
           "sourceHash": "8a9f53c46871144c",
           "fileId": "9QWmpbVAzEB6",
           "embed": "https://filemoon.org/9QWmpbVAzEB6/embed"
+        }
+      }
+    },
+    {
+      "id": "8901056",
+      "mirrors": {
+        "filemoon": {
+          "status": "pending",
+          "remoteId": "30257c33-7698-4c6d-b05d-113b9cd32af3",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T23:12:03.436Z",
+          "sourceHash": "a090a58644f54674"
+        },
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "SUystXebn0Y",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T23:12:04.153Z",
+          "sourceHash": "a090a58644f54674"
+        }
+      }
+    },
+    {
+      "id": "2775228",
+      "mirrors": {
+        "filemoon": {
+          "status": "pending",
+          "remoteId": "0de116af-7eeb-4aa4-b21a-41e8ef4e45d3",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T23:12:05.244Z",
+          "sourceHash": "25bfb05263dba53d"
+        },
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "ZDks_9yJ3is",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T23:12:05.762Z",
+          "sourceHash": "25bfb05263dba53d"
         }
       }
     }
