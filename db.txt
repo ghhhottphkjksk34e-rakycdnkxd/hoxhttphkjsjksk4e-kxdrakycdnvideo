@@ -462,7 +462,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-25T19:32:30.290Z"
+    "created_at": "2026-03-25T19:32:30.290Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "762b19db-3814-400c-93ff-0c2a494d2a8c",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T21:28:10.502Z",
+        "sourceHash": "f11fccf7015d3dc0"
+      }
+    }
   },
   {
     "id": "4008667",
@@ -477,7 +486,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-25T19:33:38.521Z"
+    "created_at": "2026-03-25T19:33:38.521Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "1b7f0a2c-e68d-4a66-ac53-fb866a562899",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T21:28:11.222Z",
+        "sourceHash": "8a9f53c46871144c"
+      }
+    }
   },
   {
     "id": "7869880",
