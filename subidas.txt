@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T21:18:45.675Z",
+  "actualizado": "2026-12-19T21:25:08.897Z",
   "copias": [
     {
       "id": "497646",
@@ -14,11 +14,13 @@
           "embed": "https://filemoon.org/2bJG85J6mOBE/embed"
         },
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "aqT6aW0BRmM",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:14:09.196Z",
-          "sourceHash": "f36815546d823310"
+          "updatedAt": "2026-12-19T21:18:45.662Z",
+          "sourceHash": "f36815546d823310",
+          "fileId": "ZrGKldb6AkIq2Ag",
+          "embed": "https://streamtape.com/e/ZrGKldb6AkIq2Ag/"
         }
       }
     },
@@ -35,11 +37,13 @@
           "embed": "https://filemoon.org/dkD3Y8RemLQK/embed"
         },
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "UPIaxMgEX7o",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:14:09.706Z",
-          "sourceHash": "38f06e05d982956a"
+          "updatedAt": "2026-12-19T21:18:47.431Z",
+          "sourceHash": "38f06e05d982956a",
+          "fileId": "yx7jlVB8mXU1r4J",
+          "embed": "https://streamtape.com/e/yx7jlVB8mXU1r4J/"
         }
       }
     },
@@ -56,11 +60,13 @@
           "embed": "https://filemoon.org/jar3X1L2z2dD/embed"
         },
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "ZIkzO7Vt1Jc",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:14:17.827Z",
-          "sourceHash": "71b0d81d681e4b97"
+          "updatedAt": "2026-12-19T21:18:47.544Z",
+          "sourceHash": "71b0d81d681e4b97",
+          "fileId": "27g38kZd9yuZwl7",
+          "embed": "https://streamtape.com/e/27g38kZd9yuZwl7/"
         }
       }
     },
@@ -77,11 +83,13 @@
           "embed": "https://filemoon.org/dZxG58eBzVjK/embed"
         },
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "cgBII9-Db6k",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:14:18.347Z",
-          "sourceHash": "fde235c988c5d84c"
+          "updatedAt": "2026-12-19T21:18:47.647Z",
+          "sourceHash": "fde235c988c5d84c",
+          "fileId": "lgMgGGMJJxt7RbR",
+          "embed": "https://streamtape.com/e/lgMgGGMJJxt7RbR/"
         }
       }
     },
@@ -96,6 +104,13 @@
           "sourceHash": "74c4cc94ceed4f77",
           "fileId": "7d5GLbvV3xRJ",
           "embed": "https://filemoon.org/7d5GLbvV3xRJ/embed"
+        },
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "bYBAlx1ccVY",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T21:18:39.671Z",
+          "sourceHash": "74c4cc94ceed4f77"
         }
       }
     },
@@ -110,6 +125,13 @@
           "sourceHash": "0bffabeedf9c977e",
           "fileId": "5pVzNRwXz7wv",
           "embed": "https://filemoon.org/5pVzNRwXz7wv/embed"
+        },
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "L7qeY8L99qU",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T21:18:40.172Z",
+          "sourceHash": "0bffabeedf9c977e"
         }
       }
     },
@@ -124,6 +146,13 @@
           "sourceHash": "c5bb44fc0eddec02",
           "fileId": "LJlGnp9v315w",
           "embed": "https://filemoon.org/LJlGnp9v315w/embed"
+        },
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "CKyI_Ump7SE",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T21:18:50.528Z",
+          "sourceHash": "c5bb44fc0eddec02"
         }
       }
     },
@@ -138,6 +167,13 @@
           "sourceHash": "bc48247ba6ed8c1f",
           "fileId": "wgWGqkxQ34oy",
           "embed": "https://filemoon.org/wgWGqkxQ34oy/embed"
+        },
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "SSprRv8ANY0",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T21:18:51.042Z",
+          "sourceHash": "bc48247ba6ed8c1f"
         }
       }
     },
@@ -145,11 +181,13 @@
       "id": "7173984",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "10f98230-9f14-409e-a764-169f684be836",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:13:12.494Z",
-          "sourceHash": "46ff9ffbd6da99df"
+          "updatedAt": "2026-12-19T21:18:48.077Z",
+          "sourceHash": "46ff9ffbd6da99df",
+          "fileId": "ex5z20qemKqk",
+          "embed": "https://filemoon.org/ex5z20qemKqk/embed"
         }
       }
     },
@@ -157,11 +195,13 @@
       "id": "1854022",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "0050d94a-0fc7-4d56-ab65-0f99e5000488",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:13:13.149Z",
-          "sourceHash": "12246144edbd6320"
+          "updatedAt": "2026-12-19T21:18:48.303Z",
+          "sourceHash": "12246144edbd6320",
+          "fileId": "BnkmW971zR0y",
+          "embed": "https://filemoon.org/BnkmW971zR0y/embed"
         }
       }
     },
@@ -169,11 +209,13 @@
       "id": "6105465",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "779a0f71-b795-4e41-9189-83d6f7f8b78d",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:13:27.522Z",
-          "sourceHash": "84d166444f3e6eb9"
+          "updatedAt": "2026-12-19T21:18:48.514Z",
+          "sourceHash": "84d166444f3e6eb9",
+          "fileId": "Zvqzld05zaD2",
+          "embed": "https://filemoon.org/Zvqzld05zaD2/embed"
         }
       }
     },
@@ -181,11 +223,13 @@
       "id": "2359289",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "8f98281c-528c-4179-a5e5-ec44701b6964",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:14:41.389Z",
-          "sourceHash": "c95466fde4c67de7"
+          "updatedAt": "2026-12-19T21:18:48.711Z",
+          "sourceHash": "c95466fde4c67de7",
+          "fileId": "qLQ36YxBm19j",
+          "embed": "https://filemoon.org/qLQ36YxBm19j/embed"
         }
       }
     },
@@ -193,11 +237,13 @@
       "id": "7202498",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "c99b08d1-606d-4365-9149-8611f5c974f5",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:14:42.049Z",
-          "sourceHash": "5ccbb5d99b25c3e7"
+          "updatedAt": "2026-12-19T21:18:48.967Z",
+          "sourceHash": "5ccbb5d99b25c3e7",
+          "fileId": "gXeGOMrk3Aa7",
+          "embed": "https://filemoon.org/gXeGOMrk3Aa7/embed"
         }
       }
     }
