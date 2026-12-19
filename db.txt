@@ -67,11 +67,13 @@
     "created_at": "2026-03-24T15:47:49.422Z",
     "mirrors": {
       "filemoon": {
-        "status": "pending",
+        "status": "ready",
         "remoteId": "0429da54-10b7-4a2f-a542-cab80d8f27fd",
         "attempts": 2,
-        "updatedAt": "2026-12-19T20:49:04.097Z",
-        "sourceHash": "71b0d81d681e4b97"
+        "updatedAt": "2026-12-19T20:55:12.268Z",
+        "sourceHash": "71b0d81d681e4b97",
+        "fileId": "jar3X1L2z2dD",
+        "embed": "https://filemoon.org/jar3X1L2z2dD/embed"
       }
     }
   },
@@ -91,11 +93,13 @@
     "created_at": "2026-03-24T15:49:05.595Z",
     "mirrors": {
       "filemoon": {
-        "status": "pending",
+        "status": "ready",
         "remoteId": "48ae1ad0-a65b-47ce-8fcf-a9304b7dab99",
         "attempts": 0,
-        "updatedAt": "2026-12-19T20:49:04.746Z",
-        "sourceHash": "fde235c988c5d84c"
+        "updatedAt": "2026-12-19T20:55:15.264Z",
+        "sourceHash": "fde235c988c5d84c",
+        "fileId": "dZxG58eBzVjK",
+        "embed": "https://filemoon.org/dZxG58eBzVjK/embed"
       }
     }
   },
@@ -115,11 +119,13 @@
     "created_at": "2026-03-25T19:17:20.843Z",
     "mirrors": {
       "filemoon": {
-        "status": "pending",
+        "status": "ready",
         "remoteId": "f494718c-242a-4296-9766-8fbdc101d23a",
         "attempts": 1,
-        "updatedAt": "2026-12-19T20:51:33.899Z",
-        "sourceHash": "74c4cc94ceed4f77"
+        "updatedAt": "2026-12-19T20:55:15.597Z",
+        "sourceHash": "74c4cc94ceed4f77",
+        "fileId": "7d5GLbvV3xRJ",
+        "embed": "https://filemoon.org/7d5GLbvV3xRJ/embed"
       }
     }
   },
@@ -139,11 +145,13 @@
     "created_at": "2026-03-25T19:17:50.886Z",
     "mirrors": {
       "filemoon": {
-        "status": "pending",
+        "status": "ready",
         "remoteId": "05914e4c-7657-4dba-93fd-86bab1d835b5",
         "attempts": 0,
-        "updatedAt": "2026-12-19T20:51:34.593Z",
-        "sourceHash": "0bffabeedf9c977e"
+        "updatedAt": "2026-12-19T20:55:15.920Z",
+        "sourceHash": "0bffabeedf9c977e",
+        "fileId": "5pVzNRwXz7wv",
+        "embed": "https://filemoon.org/5pVzNRwXz7wv/embed"
       }
     }
   },
