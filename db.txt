@@ -268,7 +268,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-25T19:24:39.103Z"
+    "created_at": "2026-03-25T19:24:39.103Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "779a0f71-b795-4e41-9189-83d6f7f8b78d",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T21:13:27.522Z",
+        "sourceHash": "84d166444f3e6eb9"
+      }
+    }
   },
   {
     "id": "2359289",
@@ -283,7 +292,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-25T19:25:08.336Z"
+    "created_at": "2026-03-25T19:25:08.336Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "error",
+        "error": "Cola remota de la plataforma llena; se reintenta solo más tarde.",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T21:13:28.205Z",
+        "sourceHash": "c95466fde4c67de7"
+      }
+    }
   },
   {
     "id": "7202498",
