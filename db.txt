@@ -12,7 +12,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-24T15:45:23.426Z"
+    "created_at": "2026-03-24T15:45:23.426Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "1311e31a-9557-4828-a628-dee6becbd3b9",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T20:36:48.406Z",
+        "sourceHash": "f36815546d823310"
+      }
+    }
   },
   {
     "id": "5642561",
@@ -27,7 +36,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-24T15:46:07.551Z"
+    "created_at": "2026-03-24T15:46:07.551Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "1311e31a-9557-4828-a628-dee6becbd3b9",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T20:36:49.053Z",
+        "sourceHash": "38f06e05d982956a"
+      }
+    }
   },
   {
     "id": "6690332",
@@ -42,7 +60,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-24T15:47:49.422Z"
+    "created_at": "2026-03-24T15:47:49.422Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "1311e31a-9557-4828-a628-dee6becbd3b9",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T20:36:49.728Z",
+        "sourceHash": "71b0d81d681e4b97"
+      }
+    }
   },
   {
     "id": "897481",
