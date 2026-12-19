@@ -88,6 +88,13 @@
         "sourceHash": "71b0d81d681e4b97",
         "fileId": "jar3X1L2z2dD",
         "embed": "https://filemoon.org/jar3X1L2z2dD/embed"
+      },
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "ZIkzO7Vt1Jc",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T21:14:17.827Z",
+        "sourceHash": "71b0d81d681e4b97"
       }
     }
   },
@@ -114,6 +121,13 @@
         "sourceHash": "fde235c988c5d84c",
         "fileId": "dZxG58eBzVjK",
         "embed": "https://filemoon.org/dZxG58eBzVjK/embed"
+      },
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "cgBII9-Db6k",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T21:14:18.347Z",
+        "sourceHash": "fde235c988c5d84c"
       }
     }
   },
