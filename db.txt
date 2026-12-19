@@ -16,9 +16,9 @@
     "mirrors": {
       "filemoon": {
         "status": "pending",
-        "remoteId": "49820560-1b2a-4e51-bc9c-b17d469e7a73",
-        "attempts": 1,
-        "updatedAt": "2026-12-19T20:43:45.572Z",
+        "remoteId": "eaac56d2-805f-4848-8635-2ad7b384e593",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T20:43:55.320Z",
         "sourceHash": "f36815546d823310"
       }
     }
@@ -40,9 +40,9 @@
     "mirrors": {
       "filemoon": {
         "status": "pending",
-        "remoteId": "49820560-1b2a-4e51-bc9c-b17d469e7a73",
-        "attempts": 1,
-        "updatedAt": "2026-12-19T20:43:46.222Z",
+        "remoteId": "eaac56d2-805f-4848-8635-2ad7b384e593",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T20:43:55.962Z",
         "sourceHash": "38f06e05d982956a"
       }
     }
@@ -64,9 +64,9 @@
     "mirrors": {
       "filemoon": {
         "status": "pending",
-        "remoteId": "49820560-1b2a-4e51-bc9c-b17d469e7a73",
-        "attempts": 1,
-        "updatedAt": "2026-12-19T20:43:46.860Z",
+        "remoteId": "eaac56d2-805f-4848-8635-2ad7b384e593",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T20:43:56.610Z",
         "sourceHash": "71b0d81d681e4b97"
       }
     }
