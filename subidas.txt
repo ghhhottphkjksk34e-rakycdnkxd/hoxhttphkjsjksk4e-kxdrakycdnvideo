@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T22:20:05.761Z",
+  "actualizado": "2026-12-19T23:11:56.082Z",
   "copias": [
     {
       "id": "497646",
@@ -244,11 +244,13 @@
           "embed": "https://filemoon.org/Zvqzld05zaD2/embed"
         },
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "LXUjDfT33BI",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:40:24.783Z",
-          "sourceHash": "84d166444f3e6eb9"
+          "updatedAt": "2026-12-19T22:20:05.686Z",
+          "sourceHash": "84d166444f3e6eb9",
+          "fileId": "vLlG8zAMXxT44bj",
+          "embed": "https://streamtape.com/e/vLlG8zAMXxT44bj/"
         }
       }
     },
@@ -265,11 +267,13 @@
           "embed": "https://filemoon.org/qLQ36YxBm19j/embed"
         },
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "MhFIlBRRwDE",
           "attempts": 0,
-          "updatedAt": "2026-12-19T21:40:25.304Z",
-          "sourceHash": "c95466fde4c67de7"
+          "updatedAt": "2026-12-19T22:20:07.577Z",
+          "sourceHash": "c95466fde4c67de7",
+          "fileId": "KXJVRXbYqjC0ZQ2",
+          "embed": "https://streamtape.com/e/KXJVRXbYqjC0ZQ2/"
         }
       }
     },
@@ -284,6 +288,13 @@
           "sourceHash": "5ccbb5d99b25c3e7",
           "fileId": "gXeGOMrk3Aa7",
           "embed": "https://filemoon.org/gXeGOMrk3Aa7/embed"
+        },
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "C4Zni3hePX0",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T22:20:22.784Z",
+          "sourceHash": "5ccbb5d99b25c3e7"
         }
       }
     },
@@ -298,6 +309,13 @@
           "sourceHash": "b18cb5771ecf0e18",
           "fileId": "Z9dzBwKxGk1b",
           "embed": "https://filemoon.org/Z9dzBwKxGk1b/embed"
+        },
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "Kb8GXRnjib4",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T22:20:23.297Z",
+          "sourceHash": "b18cb5771ecf0e18"
         }
       }
     },
