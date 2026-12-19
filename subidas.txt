@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T23:38:07.614Z",
+  "actualizado": "2026-12-19T23:46:29.769Z",
   "copias": [
     {
       "id": "497646",
@@ -370,16 +370,16 @@
       "mirrors": {
         "filemoon": {
           "status": "pending",
-          "remoteId": "30257c33-7698-4c6d-b05d-113b9cd32af3",
-          "attempts": 0,
-          "updatedAt": "2026-12-19T23:12:03.436Z",
+          "remoteId": "aecacbc3-a1cc-4238-8623-f54866ff0841",
+          "attempts": 1,
+          "updatedAt": "2026-12-19T23:38:03.951Z",
           "sourceHash": "a090a58644f54674"
         },
         "streamtape": {
           "status": "pending",
-          "remoteId": "SUystXebn0Y",
-          "attempts": 0,
-          "updatedAt": "2026-12-19T23:12:04.153Z",
+          "remoteId": "N69vVOQtAGM",
+          "attempts": 1,
+          "updatedAt": "2026-12-19T23:38:04.649Z",
           "sourceHash": "a090a58644f54674"
         }
       }
@@ -389,16 +389,16 @@
       "mirrors": {
         "filemoon": {
           "status": "pending",
-          "remoteId": "0de116af-7eeb-4aa4-b21a-41e8ef4e45d3",
-          "attempts": 0,
-          "updatedAt": "2026-12-19T23:12:05.244Z",
+          "remoteId": "ecb0a0ec-5eb3-4b00-8f56-3b93244abeaa",
+          "attempts": 1,
+          "updatedAt": "2026-12-19T23:38:05.341Z",
           "sourceHash": "25bfb05263dba53d"
         },
         "streamtape": {
           "status": "pending",
-          "remoteId": "ZDks_9yJ3is",
-          "attempts": 0,
-          "updatedAt": "2026-12-19T23:12:05.762Z",
+          "remoteId": "SYbKPwqyzTg",
+          "attempts": 1,
+          "updatedAt": "2026-12-19T23:38:05.846Z",
           "sourceHash": "25bfb05263dba53d"
         }
       }
