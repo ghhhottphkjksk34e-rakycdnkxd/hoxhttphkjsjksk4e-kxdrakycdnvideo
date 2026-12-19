@@ -67,10 +67,10 @@
     "created_at": "2026-03-24T15:47:49.422Z",
     "mirrors": {
       "filemoon": {
-        "status": "error",
-        "error": "Filemoon respondió HTTP 422: This request would exceed your remote upload queue limit. al gestionar la copia de respaldo",
+        "status": "pending",
+        "remoteId": "0429da54-10b7-4a2f-a542-cab80d8f27fd",
         "attempts": 2,
-        "updatedAt": "2026-12-19T20:46:24.589Z",
+        "updatedAt": "2026-12-19T20:49:04.097Z",
         "sourceHash": "71b0d81d681e4b97"
       }
     }
@@ -88,7 +88,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-24T15:49:05.595Z"
+    "created_at": "2026-03-24T15:49:05.595Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "48ae1ad0-a65b-47ce-8fcf-a9304b7dab99",
+        "attempts": 0,
+        "updatedAt": "2026-12-19T20:49:04.746Z",
+        "sourceHash": "fde235c988c5d84c"
+      }
+    }
   },
   {
     "id": "5720728",
@@ -103,7 +112,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-25T19:17:20.843Z"
+    "created_at": "2026-03-25T19:17:20.843Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "error",
+        "error": "Filemoon respondió HTTP 422: This request would exceed your remote upload queue limit. al gestionar la copia de respaldo",
+        "attempts": 1,
+        "updatedAt": "2026-12-19T20:49:05.394Z",
+        "sourceHash": "74c4cc94ceed4f77"
+      }
+    }
   },
   {
     "id": "8095915",
