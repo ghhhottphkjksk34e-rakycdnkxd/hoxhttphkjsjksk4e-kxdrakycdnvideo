@@ -1,15 +1,17 @@
 {
-  "actualizado": "2026-12-19T20:51:30.225Z",
+  "actualizado": "2026-12-19T20:55:12.321Z",
   "copias": [
     {
       "id": "497646",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "2878737d-f664-4281-a96e-05b955847b42",
           "attempts": 1,
-          "updatedAt": "2026-12-19T20:46:23.224Z",
-          "sourceHash": "f36815546d823310"
+          "updatedAt": "2026-12-19T20:51:30.173Z",
+          "sourceHash": "f36815546d823310",
+          "fileId": "2bJG85J6mOBE",
+          "embed": "https://filemoon.org/2bJG85J6mOBE/embed"
         }
       }
     },
@@ -17,11 +19,13 @@
       "id": "5642561",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "da115545-e49c-4991-a26d-c15de92d7f34",
           "attempts": 1,
-          "updatedAt": "2026-12-19T20:46:23.905Z",
-          "sourceHash": "38f06e05d982956a"
+          "updatedAt": "2026-12-19T20:51:32.137Z",
+          "sourceHash": "38f06e05d982956a",
+          "fileId": "dkD3Y8RemLQK",
+          "embed": "https://filemoon.org/dkD3Y8RemLQK/embed"
         }
       }
     },
@@ -29,11 +33,47 @@
       "id": "6690332",
       "mirrors": {
         "filemoon": {
-          "status": "error",
-          "error": "Filemoon respondió HTTP 422: This request would exceed your remote upload queue limit. al gestionar la copia de respaldo",
+          "status": "pending",
+          "remoteId": "0429da54-10b7-4a2f-a542-cab80d8f27fd",
           "attempts": 2,
-          "updatedAt": "2026-12-19T20:46:24.589Z",
+          "updatedAt": "2026-12-19T20:49:04.097Z",
           "sourceHash": "71b0d81d681e4b97"
+        }
+      }
+    },
+    {
+      "id": "897481",
+      "mirrors": {
+        "filemoon": {
+          "status": "pending",
+          "remoteId": "48ae1ad0-a65b-47ce-8fcf-a9304b7dab99",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T20:49:04.746Z",
+          "sourceHash": "fde235c988c5d84c"
+        }
+      }
+    },
+    {
+      "id": "5720728",
+      "mirrors": {
+        "filemoon": {
+          "status": "pending",
+          "remoteId": "f494718c-242a-4296-9766-8fbdc101d23a",
+          "attempts": 1,
+          "updatedAt": "2026-12-19T20:51:33.899Z",
+          "sourceHash": "74c4cc94ceed4f77"
+        }
+      }
+    },
+    {
+      "id": "8095915",
+      "mirrors": {
+        "filemoon": {
+          "status": "pending",
+          "remoteId": "05914e4c-7657-4dba-93fd-86bab1d835b5",
+          "attempts": 0,
+          "updatedAt": "2026-12-19T20:51:34.593Z",
+          "sourceHash": "0bffabeedf9c977e"
         }
       }
     }
