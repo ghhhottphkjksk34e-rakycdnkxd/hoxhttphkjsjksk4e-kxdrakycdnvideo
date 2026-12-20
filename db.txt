@@ -4118,9 +4118,11 @@
         "status": "error",
         "remoteId": "HsDouuFHdVY",
         "attempts": 4,
-        "updatedAt": "2026-12-20T19:11:27.795Z",
+        "updatedAt": "2026-12-20T19:12:59.392Z",
         "sourceHash": "5bdd006c84c58dbd",
-        "error": "Streamtape no pudo importar el vídeo (error)"
+        "bytesLoaded": 51,
+        "bytesTotal": 51,
+        "error": "Streamtape no pudo importar el vídeo (error, 51 de 51 bytes)"
       }
     }
   },
@@ -4151,9 +4153,11 @@
         "status": "error",
         "remoteId": "UKHjaGBSiio",
         "attempts": 4,
-        "updatedAt": "2026-12-20T19:11:27.896Z",
+        "updatedAt": "2026-12-20T19:12:59.501Z",
         "sourceHash": "43c28c08ad3fd0c6",
-        "error": "Streamtape no pudo importar el vídeo (error)"
+        "bytesLoaded": 51,
+        "bytesTotal": 51,
+        "error": "Streamtape no pudo importar el vídeo (error, 51 de 51 bytes)"
       }
     }
   },
