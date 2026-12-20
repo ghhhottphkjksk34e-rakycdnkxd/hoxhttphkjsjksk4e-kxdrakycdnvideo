@@ -714,7 +714,23 @@
       "HD",
       "Raky Atmos"
     ],
-    "created_at": "2026-03-25T19:20:02.354Z"
+    "created_at": "2026-03-25T19:20:02.354Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "0a35a000-80fe-4b93-95b7-9e6c056c38a9",
+        "attempts": 0,
+        "updatedAt": "2026-12-20T16:36:34.183Z",
+        "sourceHash": "85864f768c5540b5"
+      },
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "e78NT2PLoRI",
+        "attempts": 0,
+        "updatedAt": "2026-12-20T16:36:34.886Z",
+        "sourceHash": "85864f768c5540b5"
+      }
+    }
   },
   {
     "id": "5025849",
@@ -729,7 +745,23 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-27T12:01:35.142Z"
+    "created_at": "2026-03-27T12:01:35.142Z",
+    "mirrors": {
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "db4f1c1a-2d90-4000-86e8-ac740e36f951",
+        "attempts": 0,
+        "updatedAt": "2026-12-20T16:36:35.553Z",
+        "sourceHash": "33defabe7cda58f3"
+      },
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "b1LCFEkJoY8",
+        "attempts": 0,
+        "updatedAt": "2026-12-20T16:36:36.088Z",
+        "sourceHash": "33defabe7cda58f3"
+      }
+    }
   },
   {
     "id": "3553456",
