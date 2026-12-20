@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T14:19:59.909Z",
+  "actualizado": "2026-12-20T16:20:04.546Z",
   "copias": [
     {
       "id": "497646",
@@ -336,11 +336,13 @@
           "embed": "https://filemoon.org/RMKGJpQw31oP/embed"
         },
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "MPuwhZaJcL4",
           "attempts": 0,
-          "updatedAt": "2026-12-20T12:54:08.873Z",
-          "sourceHash": "2f34042e8b8655f5"
+          "updatedAt": "2026-12-20T14:19:59.855Z",
+          "sourceHash": "2f34042e8b8655f5",
+          "fileId": "P6o2ADa7KOiWaG",
+          "embed": "https://streamtape.com/e/P6o2ADa7KOiWaG/"
         }
       }
     },
@@ -357,11 +359,13 @@
           "embed": "https://filemoon.org/obj3jBdd3DxJ/embed"
         },
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "YF9Vl8QhUrE",
           "attempts": 0,
-          "updatedAt": "2026-12-20T12:54:09.389Z",
-          "sourceHash": "f11fccf7015d3dc0"
+          "updatedAt": "2026-12-20T14:20:02.847Z",
+          "sourceHash": "f11fccf7015d3dc0",
+          "fileId": "Jb3XaO0WrqCj49x",
+          "embed": "https://streamtape.com/e/Jb3XaO0WrqCj49x/"
         }
       }
     },
@@ -376,6 +380,32 @@
           "sourceHash": "8a9f53c46871144c",
           "fileId": "9QWmpbVAzEB6",
           "embed": "https://filemoon.org/9QWmpbVAzEB6/embed"
+        },
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "RbJdJW3oRy0",
+          "attempts": 0,
+          "updatedAt": "2026-12-20T14:20:04.649Z",
+          "sourceHash": "8a9f53c46871144c"
+        }
+      }
+    },
+    {
+      "id": "7869880",
+      "mirrors": {
+        "filemoon": {
+          "status": "pending",
+          "remoteId": "66f7b9d9-0901-44f3-a05d-4f43982b5d1a",
+          "attempts": 0,
+          "updatedAt": "2026-12-20T14:20:05.515Z",
+          "sourceHash": "334c6e3d84bcaf41"
+        },
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "H4wzAaiMc6Q",
+          "attempts": 0,
+          "updatedAt": "2026-12-20T14:20:06.030Z",
+          "sourceHash": "334c6e3d84bcaf41"
         }
       }
     },
