@@ -3962,20 +3962,18 @@
     "created_at": "2026-05-06T11:27:27.352Z",
     "mirrors": {
       "filemoon": {
-        "status": "error",
-        "remoteId": "b2b58bbe-f1b0-4a6c-abcd-6037b0dd00d0",
+        "status": "pending",
+        "remoteId": "2cbc9b5a-0ace-4a16-8a27-9c8b7c9a8e06",
         "attempts": 2,
-        "updatedAt": "2026-12-20T12:20:05.841Z",
-        "sourceHash": "f3e5c29b46a5a57e",
-        "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
+        "updatedAt": "2026-12-20T12:20:08.573Z",
+        "sourceHash": "f3e5c29b46a5a57e"
       },
       "streamtape": {
-        "status": "error",
-        "remoteId": "HPnUuFfILfw",
+        "status": "pending",
+        "remoteId": "Ct6I9CyUXTI",
         "attempts": 2,
-        "updatedAt": "2026-12-20T12:20:06.185Z",
-        "sourceHash": "f3e5c29b46a5a57e",
-        "error": "Streamtape no pudo importar el vídeo (error)"
+        "updatedAt": "2026-12-20T12:20:09.270Z",
+        "sourceHash": "f3e5c29b46a5a57e"
       }
     }
   },
@@ -3995,20 +3993,18 @@
     "created_at": "2026-05-06T11:27:34.225Z",
     "mirrors": {
       "filemoon": {
-        "status": "error",
-        "remoteId": "a5feb67d-b660-4376-8c5e-9aa2dd720bfb",
+        "status": "pending",
+        "remoteId": "c1468996-4ca7-446e-befc-a098686e5227",
         "attempts": 2,
-        "updatedAt": "2026-12-20T12:20:06.379Z",
-        "sourceHash": "d03fa6a428d15757",
-        "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
+        "updatedAt": "2026-12-20T12:20:09.983Z",
+        "sourceHash": "d03fa6a428d15757"
       },
       "streamtape": {
-        "status": "error",
-        "remoteId": "GtVvoLCMS74",
+        "status": "pending",
+        "remoteId": "flP3G-4P04U",
         "attempts": 2,
-        "updatedAt": "2026-12-20T12:20:06.488Z",
-        "sourceHash": "d03fa6a428d15757",
-        "error": "Streamtape no pudo importar el vídeo (error)"
+        "updatedAt": "2026-12-20T12:20:10.497Z",
+        "sourceHash": "d03fa6a428d15757"
       }
     }
   }
