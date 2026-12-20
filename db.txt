@@ -1140,6 +1140,13 @@
         "sourceHash": "83c873aaa127b9bc",
         "fileId": "rk9zKPEPG0lY",
         "embed": "https://filemoon.org/rk9zKPEPG0lY/embed"
+      },
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "IfcxF65ruZw",
+        "attempts": 0,
+        "updatedAt": "2026-12-20T19:21:49.748Z",
+        "sourceHash": "83c873aaa127b9bc"
       }
     }
   },
@@ -1166,6 +1173,13 @@
         "sourceHash": "da5ca65be0be4d7f",
         "fileId": "E1x3AEA63yk6",
         "embed": "https://filemoon.org/E1x3AEA63yk6/embed"
+      },
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "RRJhijC0sns",
+        "attempts": 0,
+        "updatedAt": "2026-12-20T19:21:50.253Z",
+        "sourceHash": "da5ca65be0be4d7f"
       }
     }
   },
