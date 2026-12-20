@@ -514,11 +514,13 @@
         "embed": "https://filemoon.org/RMKGJpQw31oP/embed"
       },
       "streamtape": {
-        "status": "pending",
+        "status": "ready",
         "remoteId": "MPuwhZaJcL4",
         "attempts": 0,
-        "updatedAt": "2026-12-20T12:54:08.873Z",
-        "sourceHash": "2f34042e8b8655f5"
+        "updatedAt": "2026-12-20T14:19:59.855Z",
+        "sourceHash": "2f34042e8b8655f5",
+        "fileId": "P6o2ADa7KOiWaG",
+        "embed": "https://streamtape.com/e/P6o2ADa7KOiWaG/"
       }
     }
   },
@@ -547,11 +549,13 @@
         "embed": "https://filemoon.org/obj3jBdd3DxJ/embed"
       },
       "streamtape": {
-        "status": "pending",
+        "status": "ready",
         "remoteId": "YF9Vl8QhUrE",
         "attempts": 0,
-        "updatedAt": "2026-12-20T12:54:09.389Z",
-        "sourceHash": "f11fccf7015d3dc0"
+        "updatedAt": "2026-12-20T14:20:02.847Z",
+        "sourceHash": "f11fccf7015d3dc0",
+        "fileId": "Jb3XaO0WrqCj49x",
+        "embed": "https://streamtape.com/e/Jb3XaO0WrqCj49x/"
       }
     }
   },
