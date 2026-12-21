@@ -4476,12 +4476,11 @@
     "created_at": "2026-05-06T11:27:11.960Z",
     "mirrors": {
       "filemoon": {
-        "status": "error",
-        "remoteId": "4920ebec-b575-4c77-82d9-670f499fb3c1",
+        "status": "pending",
+        "remoteId": "b6b798a2-d9a4-4b4f-afa7-17aa4a6adcc5",
         "attempts": 7,
-        "updatedAt": "2026-12-21T21:06:06.253Z",
-        "sourceHash": "3e982ca07112e185",
-        "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
+        "updatedAt": "2026-12-21T22:20:44.399Z",
+        "sourceHash": "3e982ca07112e185"
       },
       "streamtape": {
         "status": "ready",
@@ -4512,12 +4511,11 @@
     "created_at": "2026-05-06T11:27:19.174Z",
     "mirrors": {
       "filemoon": {
-        "status": "error",
-        "remoteId": "96104cd4-186a-46e1-87b5-54ad76c0e387",
+        "status": "pending",
+        "remoteId": "45077741-e03f-45bc-b48b-a1b3b4787312",
         "attempts": 7,
-        "updatedAt": "2026-12-21T21:06:06.550Z",
-        "sourceHash": "556cd8f4ea264760",
-        "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
+        "updatedAt": "2026-12-21T22:20:51.564Z",
+        "sourceHash": "556cd8f4ea264760"
       },
       "streamtape": {
         "status": "ready",
