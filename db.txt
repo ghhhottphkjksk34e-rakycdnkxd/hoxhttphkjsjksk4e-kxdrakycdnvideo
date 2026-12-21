@@ -447,7 +447,7 @@
         "status": "ready",
         "remoteId": "C4Zni3hePX0",
         "attempts": 0,
-        "updatedAt": "2026-12-19T23:46:29.688Z",
+        "updatedAt": "2026-12-21T00:20:41.801Z",
         "sourceHash": "5ccbb5d99b25c3e7",
         "fileId": "ZPbKAP8JZMhoQY",
         "embed": "https://streamtape.com/e/ZPbKAP8JZMhoQY/"
@@ -482,7 +482,7 @@
         "status": "ready",
         "remoteId": "Kb8GXRnjib4",
         "attempts": 0,
-        "updatedAt": "2026-12-19T23:46:32.310Z",
+        "updatedAt": "2026-12-21T00:20:41.914Z",
         "sourceHash": "b18cb5771ecf0e18",
         "fileId": "LYvegMDbOdfRlWA",
         "embed": "https://streamtape.com/e/LYvegMDbOdfRlWA/"
