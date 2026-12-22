@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T14:20:39.909Z",
+  "actualizado": "2026-12-22T14:27:14.775Z",
   "copias": [
     {
       "id": "497646",
@@ -339,7 +339,7 @@
           "status": "ready",
           "remoteId": "MPuwhZaJcL4",
           "attempts": 0,
-          "updatedAt": "2026-12-21T14:20:28.121Z",
+          "updatedAt": "2026-12-22T14:20:44.665Z",
           "sourceHash": "2f34042e8b8655f5",
           "fileId": "P6o2ADa7KOiWaG",
           "embed": "https://streamtape.com/e/P6o2ADa7KOiWaG/"
@@ -362,7 +362,7 @@
           "status": "ready",
           "remoteId": "YF9Vl8QhUrE",
           "attempts": 0,
-          "updatedAt": "2026-12-21T14:20:28.247Z",
+          "updatedAt": "2026-12-22T14:20:44.824Z",
           "sourceHash": "f11fccf7015d3dc0",
           "fileId": "Jb3XaO0WrqCj49x",
           "embed": "https://streamtape.com/e/Jb3XaO0WrqCj49x/"
@@ -1381,11 +1381,15 @@
       "id": "8708338",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "Hij0qpBd7uU",
           "attempts": 0,
-          "updatedAt": "2026-12-22T12:27:35.772Z",
-          "sourceHash": "2ab72721348fa51e"
+          "updatedAt": "2026-12-22T14:20:39.802Z",
+          "sourceHash": "2ab72721348fa51e",
+          "bytesLoaded": 68935015,
+          "bytesTotal": 68935015,
+          "fileId": "DqbG3AbzDPHkodq",
+          "embed": "https://streamtape.com/e/DqbG3AbzDPHkodq/"
         }
       }
     },
@@ -1393,11 +1397,15 @@
       "id": "7796646",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "V5T8TcekuqI",
           "attempts": 0,
-          "updatedAt": "2026-12-22T12:27:36.292Z",
-          "sourceHash": "13db357f182615dc"
+          "updatedAt": "2026-12-22T14:20:42.925Z",
+          "sourceHash": "13db357f182615dc",
+          "bytesLoaded": 147099272,
+          "bytesTotal": 147099272,
+          "fileId": "2kkqV09O8jsZ9oQ",
+          "embed": "https://streamtape.com/e/2kkqV09O8jsZ9oQ/"
         }
       }
     },
@@ -1501,11 +1509,12 @@
       "id": "2142739",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "error",
           "remoteId": "52143d9a-1bb5-4e40-9f7c-27f4ae77926f",
-          "attempts": 13,
-          "updatedAt": "2026-12-22T12:21:35.207Z",
-          "sourceHash": "be24d7bcfd5da0fb"
+          "attempts": 14,
+          "updatedAt": "2026-12-22T14:20:38.154Z",
+          "sourceHash": "be24d7bcfd5da0fb",
+          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
         },
         "streamtape": {
           "status": "ready",
@@ -1524,11 +1533,12 @@
       "id": "1177625",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "error",
           "remoteId": "952a6fc4-6345-4e96-81ba-3040c582dd02",
-          "attempts": 11,
-          "updatedAt": "2026-12-22T12:21:42.343Z",
-          "sourceHash": "3874b609be26622f"
+          "attempts": 12,
+          "updatedAt": "2026-12-22T14:20:38.402Z",
+          "sourceHash": "3874b609be26622f",
+          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
         },
         "streamtape": {
           "status": "ready",
@@ -1691,12 +1701,11 @@
       "id": "7916277",
       "mirrors": {
         "filemoon": {
-          "status": "error",
-          "remoteId": "65753629-1fec-4336-9e97-e00590641263",
+          "status": "pending",
+          "remoteId": "9c342de1-b781-4f17-be3e-fce6d2087d6b",
           "attempts": 12,
-          "updatedAt": "2026-12-22T12:27:32.942Z",
-          "sourceHash": "3e982ca07112e185",
-          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
+          "updatedAt": "2026-12-22T14:20:53.431Z",
+          "sourceHash": "3e982ca07112e185"
         },
         "streamtape": {
           "status": "ready",
@@ -1715,12 +1724,11 @@
       "id": "7760594",
       "mirrors": {
         "filemoon": {
-          "status": "error",
-          "remoteId": "a3b3a6f6-bc1d-47c0-8f0f-7bac6f8576b5",
+          "status": "pending",
+          "remoteId": "b84825ea-53bc-49dd-96db-b3ab213e9732",
           "attempts": 12,
-          "updatedAt": "2026-12-22T12:27:33.170Z",
-          "sourceHash": "556cd8f4ea264760",
-          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
+          "updatedAt": "2026-12-22T14:21:01.088Z",
+          "sourceHash": "556cd8f4ea264760"
         },
         "streamtape": {
           "status": "ready",
