@@ -2333,7 +2333,16 @@
       "HD",
       "Raky Atmos"
     ],
-    "created_at": "2026-03-27T20:24:29.893Z"
+    "created_at": "2026-03-27T20:24:29.893Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "BHvZ54Umq98",
+        "attempts": 0,
+        "updatedAt": "2026-12-22T14:49:19.644Z",
+        "sourceHash": "2e2dd8f94ea7e17d"
+      }
+    }
   },
   {
     "id": "5499837",
@@ -2348,7 +2357,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-28T14:21:48.566Z"
+    "created_at": "2026-03-28T14:21:48.566Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "YPrI7tZiKMU",
+        "attempts": 0,
+        "updatedAt": "2026-12-22T14:49:20.225Z",
+        "sourceHash": "07664fb6e80bde1a"
+      }
+    }
   },
   {
     "id": "5063656",
