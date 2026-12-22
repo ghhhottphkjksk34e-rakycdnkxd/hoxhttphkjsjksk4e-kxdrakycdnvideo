@@ -4376,7 +4376,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-04-22T10:03:21.080Z"
+    "created_at": "2026-04-22T10:03:21.080Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "fpylc-rScmo",
+        "attempts": 0,
+        "updatedAt": "2026-12-22T23:28:19.896Z",
+        "sourceHash": "0c42fb932659e09f"
+      }
+    }
   },
   {
     "id": "5405033",
@@ -4391,7 +4400,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-04-22T10:03:34.461Z"
+    "created_at": "2026-04-22T10:03:34.461Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "GnM19TvDHQg",
+        "attempts": 0,
+        "updatedAt": "2026-12-22T23:28:20.401Z",
+        "sourceHash": "6dc27e9ba437b017"
+      }
+    }
   },
   {
     "id": "8687046",
