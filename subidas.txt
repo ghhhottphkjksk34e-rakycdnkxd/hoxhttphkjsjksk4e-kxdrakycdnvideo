@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T18:18:16.750Z",
+  "actualizado": "2026-12-22T18:20:47.768Z",
   "copias": [
     {
       "id": "497646",
@@ -1765,11 +1765,15 @@
       "id": "5622701",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "LDWvB15Zk-Q",
           "attempts": 0,
-          "updatedAt": "2026-12-22T18:06:57.784Z",
-          "sourceHash": "d1a14eb14f428cb0"
+          "updatedAt": "2026-12-22T18:18:16.688Z",
+          "sourceHash": "d1a14eb14f428cb0",
+          "bytesLoaded": 188931416,
+          "bytesTotal": 188931416,
+          "fileId": "JJzexvqAkghjlY9",
+          "embed": "https://streamtape.com/e/JJzexvqAkghjlY9/"
         }
       }
     },
@@ -1777,11 +1781,15 @@
       "id": "3612822",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "KoU_Cd7sOhk",
           "attempts": 0,
-          "updatedAt": "2026-12-22T18:06:58.366Z",
-          "sourceHash": "e48a889007d5360b"
+          "updatedAt": "2026-12-22T18:18:18.797Z",
+          "sourceHash": "e48a889007d5360b",
+          "bytesLoaded": 0,
+          "bytesTotal": 0,
+          "fileId": "kzaBrpb6p6FQV6",
+          "embed": "https://streamtape.com/e/kzaBrpb6p6FQV6/"
         }
       }
     },
@@ -1789,11 +1797,15 @@
       "id": "6017546",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "YdfmLGVumtg",
           "attempts": 0,
-          "updatedAt": "2026-12-22T18:07:55.160Z",
-          "sourceHash": "299f7d7797702570"
+          "updatedAt": "2026-12-22T18:18:18.969Z",
+          "sourceHash": "299f7d7797702570",
+          "bytesLoaded": 0,
+          "bytesTotal": 0,
+          "fileId": "rlkqx7rYRMfb7dZ",
+          "embed": "https://streamtape.com/e/rlkqx7rYRMfb7dZ/"
         }
       }
     },
@@ -1801,11 +1813,39 @@
       "id": "8582740",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "Q-HTXTqh1zY",
           "attempts": 0,
-          "updatedAt": "2026-12-22T18:07:55.743Z",
-          "sourceHash": "093306aee6cc7418"
+          "updatedAt": "2026-12-22T18:18:19.154Z",
+          "sourceHash": "093306aee6cc7418",
+          "bytesLoaded": 0,
+          "bytesTotal": 0,
+          "fileId": "qKJ7kB4OQeCzp12",
+          "embed": "https://streamtape.com/e/qKJ7kB4OQeCzp12/"
+        }
+      }
+    },
+    {
+      "id": "2447509",
+      "mirrors": {
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "cuuVEy27tAs",
+          "attempts": 0,
+          "updatedAt": "2026-12-22T18:18:21.177Z",
+          "sourceHash": "13c0203b74b692f4"
+        }
+      }
+    },
+    {
+      "id": "528935",
+      "mirrors": {
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "YVbeAbqvxc0",
+          "attempts": 0,
+          "updatedAt": "2026-12-22T18:18:21.788Z",
+          "sourceHash": "18a35a560a868db4"
         }
       }
     },
@@ -2029,11 +2069,12 @@
       "id": "2112141",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "error",
           "remoteId": "12fb8ab8-c6cf-4b90-a912-7a4a57204cb8",
-          "attempts": 7,
-          "updatedAt": "2026-12-22T18:06:20.545Z",
-          "sourceHash": "43c28c08ad3fd0c6"
+          "attempts": 8,
+          "updatedAt": "2026-12-22T18:18:15.443Z",
+          "sourceHash": "43c28c08ad3fd0c6",
+          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
         },
         "streamtape": {
           "status": "ready",
@@ -2052,11 +2093,12 @@
       "id": "6411808",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "error",
           "remoteId": "e4e2279d-1eb3-4f59-ac5b-fdfee4abc307",
-          "attempts": 8,
-          "updatedAt": "2026-12-22T18:06:31.761Z",
-          "sourceHash": "41ab034a21909442"
+          "attempts": 9,
+          "updatedAt": "2026-12-22T18:18:15.747Z",
+          "sourceHash": "41ab034a21909442",
+          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
         },
         "streamtape": {
           "status": "ready",
@@ -2075,12 +2117,11 @@
       "id": "5470191",
       "mirrors": {
         "filemoon": {
-          "status": "error",
-          "remoteId": "77332d8a-424c-4e86-ad7a-3ce0bde8730b",
+          "status": "pending",
+          "remoteId": "3d84c917-775a-4b9b-a5f4-1e77564b4841",
           "attempts": 10,
-          "updatedAt": "2026-12-22T17:05:02.569Z",
-          "sourceHash": "ffe9b1783350032c",
-          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
+          "updatedAt": "2026-12-22T18:14:47.066Z",
+          "sourceHash": "ffe9b1783350032c"
         },
         "streamtape": {
           "status": "ready",
@@ -2099,12 +2140,11 @@
       "id": "7916277",
       "mirrors": {
         "filemoon": {
-          "status": "error",
-          "remoteId": "9c342de1-b781-4f17-be3e-fce6d2087d6b",
+          "status": "pending",
+          "remoteId": "2dced535-1697-46ad-ae57-531f6692ba47",
           "attempts": 13,
-          "updatedAt": "2026-12-22T14:49:39.348Z",
-          "sourceHash": "3e982ca07112e185",
-          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
+          "updatedAt": "2026-12-22T18:14:54.722Z",
+          "sourceHash": "3e982ca07112e185"
         },
         "streamtape": {
           "status": "ready",
