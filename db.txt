@@ -2674,7 +2674,16 @@
     "tags": [
       "4K"
     ],
-    "created_at": "2026-04-20T19:06:38.913Z"
+    "created_at": "2026-04-20T19:06:38.913Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "S0LJ0OEm0Rs",
+        "attempts": 0,
+        "updatedAt": "2026-12-22T16:58:30.327Z",
+        "sourceHash": "4b0f6540806eb365"
+      }
+    }
   },
   {
     "id": "3317877",
@@ -2690,7 +2699,16 @@
       "HD",
       "Raky Atmos"
     ],
-    "created_at": "2026-03-27T20:17:30.559Z"
+    "created_at": "2026-03-27T20:17:30.559Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "JA5MhLMT8Hk",
+        "attempts": 0,
+        "updatedAt": "2026-12-22T16:58:30.853Z",
+        "sourceHash": "495913a4a7186fb7"
+      }
+    }
   },
   {
     "id": "1272884",
