@@ -2559,7 +2559,16 @@
       "HD",
       "Raky Atmos"
     ],
-    "created_at": "2026-03-28T14:26:56.804Z"
+    "created_at": "2026-03-28T14:26:56.804Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "FEJ8jFXj5U4",
+        "attempts": 0,
+        "updatedAt": "2026-12-22T16:34:13.996Z",
+        "sourceHash": "382ede8e75cff5dd"
+      }
+    }
   },
   {
     "id": "5267183",
@@ -2575,7 +2584,16 @@
       "HD",
       "Raky Atmos"
     ],
-    "created_at": "2026-03-27T20:26:01.761Z"
+    "created_at": "2026-03-27T20:26:01.761Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "L3Ltv4AYYHc",
+        "attempts": 0,
+        "updatedAt": "2026-12-22T16:34:14.551Z",
+        "sourceHash": "a307b3a9e1c354fe"
+      }
+    }
   },
   {
     "id": "5284046",
