@@ -1828,7 +1828,16 @@
     "tags": [
       "4K"
     ],
-    "created_at": "2026-03-27T20:13:45.287Z"
+    "created_at": "2026-03-27T20:13:45.287Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "VVukyJXmRXI",
+        "attempts": 0,
+        "updatedAt": "2026-12-22T00:00:26.796Z",
+        "sourceHash": "283fc40296b4fd8e"
+      }
+    }
   },
   {
     "id": "7886450",
@@ -1843,7 +1852,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-03-27T20:14:52.057Z"
+    "created_at": "2026-03-27T20:14:52.057Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "eotqFBJoWWQ",
+        "attempts": 0,
+        "updatedAt": "2026-12-22T00:00:27.302Z",
+        "sourceHash": "fec6417d10887c5f"
+      }
+    }
   },
   {
     "id": "8697338",
