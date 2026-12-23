@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T15:17:29.385Z",
+  "actualizado": "2026-12-23T15:35:06.195Z",
   "copias": [
     {
       "id": "497646",
@@ -1466,7 +1466,7 @@
           "status": "ready",
           "remoteId": "BHvZ54Umq98",
           "attempts": 0,
-          "updatedAt": "2026-12-22T15:14:28.340Z",
+          "updatedAt": "2026-12-23T15:17:21.596Z",
           "sourceHash": "2e2dd8f94ea7e17d",
           "bytesLoaded": 97411077,
           "bytesTotal": 97411077,
@@ -1482,7 +1482,7 @@
           "status": "ready",
           "remoteId": "YPrI7tZiKMU",
           "attempts": 0,
-          "updatedAt": "2026-12-22T15:14:30.701Z",
+          "updatedAt": "2026-12-23T15:17:21.720Z",
           "sourceHash": "07664fb6e80bde1a",
           "bytesLoaded": 0,
           "bytesTotal": 0,
@@ -1498,7 +1498,7 @@
           "status": "ready",
           "remoteId": "fN08sClXm_k",
           "attempts": 0,
-          "updatedAt": "2026-12-22T15:14:30.870Z",
+          "updatedAt": "2026-12-23T15:17:21.829Z",
           "sourceHash": "4e8a997a148de88d",
           "bytesLoaded": 0,
           "bytesTotal": 0,
@@ -1514,7 +1514,7 @@
           "status": "ready",
           "remoteId": "V926pcjV15M",
           "attempts": 0,
-          "updatedAt": "2026-12-22T15:14:31.058Z",
+          "updatedAt": "2026-12-23T15:17:21.938Z",
           "sourceHash": "186f8da44188dc2e",
           "bytesLoaded": 0,
           "bytesTotal": 0,
