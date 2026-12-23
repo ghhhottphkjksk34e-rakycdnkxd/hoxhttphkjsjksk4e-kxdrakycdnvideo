@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T05:39:47.413Z",
+  "actualizado": "2026-12-23T06:20:45.156Z",
   "copias": [
     {
       "id": "497646",
@@ -1306,7 +1306,7 @@
           "status": "ready",
           "remoteId": "FbAGIr6USns",
           "attempts": 0,
-          "updatedAt": "2026-12-22T04:20:54.350Z",
+          "updatedAt": "2026-12-23T05:39:27.182Z",
           "sourceHash": "4e4fa7973f80c6a8",
           "bytesLoaded": 64095110,
           "bytesTotal": 64095110,
@@ -1322,7 +1322,7 @@
           "status": "ready",
           "remoteId": "A2toPd7Am9I",
           "attempts": 0,
-          "updatedAt": "2026-12-22T04:20:56.241Z",
+          "updatedAt": "2026-12-23T05:39:27.294Z",
           "sourceHash": "13fac87fc4748083",
           "bytesLoaded": 0,
           "bytesTotal": 0,
@@ -2879,12 +2879,11 @@
       "id": "7795560",
       "mirrors": {
         "filemoon": {
-          "status": "error",
-          "remoteId": "ee2df459-efe7-42c5-9565-6e1057fdf441",
+          "status": "pending",
+          "remoteId": "1e618bb8-6de5-458d-a961-ad2333b74c33",
           "attempts": 12,
-          "updatedAt": "2026-12-22T22:47:59.180Z",
-          "sourceHash": "d1bc0362a127b4a3",
-          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
+          "updatedAt": "2026-12-23T05:39:36.506Z",
+          "sourceHash": "d1bc0362a127b4a3"
         },
         "streamtape": {
           "status": "ready",
@@ -2903,12 +2902,11 @@
       "id": "2142739",
       "mirrors": {
         "filemoon": {
-          "status": "error",
-          "remoteId": "d7becf74-8f43-40bc-90f9-2b332e60a155",
+          "status": "pending",
+          "remoteId": "d32a5bd5-96ac-4ae3-95ca-9d529af6ae0e",
           "attempts": 19,
-          "updatedAt": "2026-12-23T03:58:25.630Z",
-          "sourceHash": "be24d7bcfd5da0fb",
-          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
+          "updatedAt": "2026-12-23T05:39:45.664Z",
+          "sourceHash": "be24d7bcfd5da0fb"
         },
         "streamtape": {
           "status": "ready",
@@ -2951,11 +2949,12 @@
       "id": "4481085",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "error",
           "remoteId": "b5917547-2ab5-4270-bc66-ecd86972d6fb",
-          "attempts": 14,
-          "updatedAt": "2026-12-23T04:20:39.141Z",
-          "sourceHash": "8afaef3fec3acf45"
+          "attempts": 15,
+          "updatedAt": "2026-12-23T05:39:24.233Z",
+          "sourceHash": "8afaef3fec3acf45",
+          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
         },
         "streamtape": {
           "status": "ready",
@@ -2974,11 +2973,12 @@
       "id": "2015211",
       "mirrors": {
         "filemoon": {
-          "status": "pending",
+          "status": "error",
           "remoteId": "8c0a6e42-b1be-4968-98c9-722a1a8e9918",
-          "attempts": 12,
-          "updatedAt": "2026-12-23T04:20:46.320Z",
-          "sourceHash": "3ab498f1e883cb4c"
+          "attempts": 13,
+          "updatedAt": "2026-12-23T05:39:24.445Z",
+          "sourceHash": "3ab498f1e883cb4c",
+          "error": "Filemoon no pudo importar el vídeo ([REMOTE_HTTP_FORBIDDEN] The remote server blocked this download request (HTTP 403). Please use another direct file URL or upload the file directly.)"
         },
         "streamtape": {
           "status": "ready",
@@ -3104,7 +3104,7 @@
           "status": "ready",
           "remoteId": "dZJ2vsHbXzM",
           "attempts": 5,
-          "updatedAt": "2026-12-22T04:20:58.151Z",
+          "updatedAt": "2026-12-23T05:39:27.407Z",
           "sourceHash": "3e982ca07112e185",
           "bytesLoaded": 557063041,
           "bytesTotal": 557063041,
@@ -3128,7 +3128,7 @@
           "status": "ready",
           "remoteId": "KaIOa0LnAag",
           "attempts": 5,
-          "updatedAt": "2026-12-22T04:20:58.254Z",
+          "updatedAt": "2026-12-23T05:39:27.518Z",
           "sourceHash": "556cd8f4ea264760",
           "bytesLoaded": 760453198,
           "bytesTotal": 760453198,
