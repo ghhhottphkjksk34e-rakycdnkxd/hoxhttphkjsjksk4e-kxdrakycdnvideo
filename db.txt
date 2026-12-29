@@ -1438,6 +1438,13 @@
         "bytesTotal": 0,
         "fileId": "MJZl629maOfw1x",
         "embed": "https://streamtape.com/e/MJZl629maOfw1x/"
+      },
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "e49ece1f-6aaa-4a82-9346-c10556700b28",
+        "attempts": 0,
+        "updatedAt": "2026-12-29T22:19:56.384Z",
+        "sourceHash": "46ee36f5d04b1fa7"
       }
     }
   },
@@ -1466,6 +1473,13 @@
         "bytesTotal": 0,
         "fileId": "KgYGYPrLv1u00mQ",
         "embed": "https://streamtape.com/e/KgYGYPrLv1u00mQ/"
+      },
+      "filemoon": {
+        "status": "pending",
+        "remoteId": "de17bc52-0d5f-4cac-ad95-166c1975d7f9",
+        "attempts": 0,
+        "updatedAt": "2026-12-29T22:19:57.016Z",
+        "sourceHash": "001c7a4866eef764"
       }
     }
   },
@@ -1494,6 +1508,13 @@
         "bytesTotal": 0,
         "fileId": "qvgAqvjYRoFz02V",
         "embed": "https://streamtape.com/e/qvgAqvjYRoFz02V/"
+      },
+      "filemoon": {
+        "status": "error",
+        "error": "Cola remota de la plataforma llena; se reintenta solo más tarde.",
+        "attempts": 0,
+        "updatedAt": "2026-12-29T22:19:57.645Z",
+        "sourceHash": "c6555a1bcca04648"
       }
     }
   },
@@ -1522,6 +1543,13 @@
         "bytesTotal": 191786472,
         "fileId": "AJbP42wbk3uXkrL",
         "embed": "https://streamtape.com/e/AJbP42wbk3uXkrL/"
+      },
+      "filemoon": {
+        "status": "error",
+        "error": "Cola remota de la plataforma llena; se reintenta solo más tarde.",
+        "attempts": 0,
+        "updatedAt": "2026-12-29T22:19:58.311Z",
+        "sourceHash": "5b8f716d85a3c1f3"
       }
     }
   },
