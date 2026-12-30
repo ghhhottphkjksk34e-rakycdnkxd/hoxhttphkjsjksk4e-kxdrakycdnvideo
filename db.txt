@@ -5156,14 +5156,11 @@
     "created_at": "2026-04-22T11:13:44.657Z",
     "mirrors": {
       "streamtape": {
-        "status": "error",
-        "remoteId": "E01Pjqmmcbg",
+        "status": "pending",
+        "remoteId": "VzrO2GDvQdA",
         "attempts": 2,
-        "updatedAt": "2026-12-30T04:19:59.623Z",
-        "sourceHash": "bfba6928909ed029",
-        "bytesLoaded": 196,
-        "bytesTotal": 196,
-        "error": "Streamtape no pudo importar el vídeo (error, 196 de 196 bytes)"
+        "updatedAt": "2026-12-30T04:20:04.053Z",
+        "sourceHash": "bfba6928909ed029"
       }
     }
   },
@@ -5294,7 +5291,16 @@
       "HD",
       "Raky Atmos"
     ],
-    "created_at": "2026-04-22T10:21:24.377Z"
+    "created_at": "2026-04-22T10:21:24.377Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "T-cV6TP_seU",
+        "attempts": 0,
+        "updatedAt": "2026-12-30T04:20:04.566Z",
+        "sourceHash": "e3feb71cc857cfe7"
+      }
+    }
   },
   {
     "id": "5812588",
@@ -5309,7 +5315,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-04-22T11:17:46.130Z"
+    "created_at": "2026-04-22T11:17:46.130Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "b5NMr_qzNwE",
+        "attempts": 0,
+        "updatedAt": "2026-12-30T04:20:05.082Z",
+        "sourceHash": "7fbb7837817a65e5"
+      }
+    }
   },
   {
     "id": "5274306",
@@ -5324,7 +5339,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-04-22T11:18:07.033Z"
+    "created_at": "2026-04-22T11:18:07.033Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "PkHg7W7UxkI",
+        "attempts": 0,
+        "updatedAt": "2026-12-30T04:20:05.597Z",
+        "sourceHash": "9d533b3ab113b664"
+      }
+    }
   },
   {
     "id": "8207333",
