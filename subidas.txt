@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T04:47:21.248Z",
+  "actualizado": "2026-12-30T04:54:56.932Z",
   "copias": [
     {
       "id": "497646",
@@ -3080,11 +3080,14 @@
       "id": "8342193",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "error",
           "remoteId": "VzrO2GDvQdA",
-          "attempts": 2,
-          "updatedAt": "2026-12-30T04:20:04.053Z",
-          "sourceHash": "bfba6928909ed029"
+          "attempts": 3,
+          "updatedAt": "2026-12-30T04:47:20.815Z",
+          "sourceHash": "bfba6928909ed029",
+          "bytesLoaded": 196,
+          "bytesTotal": 196,
+          "error": "Streamtape no pudo importar el vídeo (error, 196 de 196 bytes)"
         }
       }
     },
@@ -3156,11 +3159,15 @@
       "id": "7039472",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "T-cV6TP_seU",
           "attempts": 0,
-          "updatedAt": "2026-12-30T04:20:04.566Z",
-          "sourceHash": "e3feb71cc857cfe7"
+          "updatedAt": "2026-12-30T04:47:21.149Z",
+          "sourceHash": "e3feb71cc857cfe7",
+          "bytesLoaded": 367231416,
+          "bytesTotal": 367231416,
+          "fileId": "6pl0BJqerWS9woj",
+          "embed": "https://streamtape.com/e/6pl0BJqerWS9woj/"
         }
       }
     },
@@ -3168,11 +3175,15 @@
       "id": "5812588",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "b5NMr_qzNwE",
           "attempts": 0,
-          "updatedAt": "2026-12-30T04:20:05.082Z",
-          "sourceHash": "7fbb7837817a65e5"
+          "updatedAt": "2026-12-30T04:47:21.172Z",
+          "sourceHash": "7fbb7837817a65e5",
+          "bytesLoaded": 596190454,
+          "bytesTotal": 596190454,
+          "fileId": "9PvPW7Gpzmhaw06",
+          "embed": "https://streamtape.com/e/9PvPW7Gpzmhaw06/"
         }
       }
     },
@@ -3181,10 +3192,82 @@
       "mirrors": {
         "streamtape": {
           "status": "pending",
-          "remoteId": "PkHg7W7UxkI",
-          "attempts": 0,
-          "updatedAt": "2026-12-30T04:20:05.597Z",
+          "remoteId": "GWghardt1Cg",
+          "attempts": 1,
+          "updatedAt": "2026-12-30T04:47:24.700Z",
           "sourceHash": "9d533b3ab113b664"
+        }
+      }
+    },
+    {
+      "id": "8207333",
+      "mirrors": {
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "QbcNl0C0bhA",
+          "attempts": 0,
+          "updatedAt": "2026-12-30T04:43:54.095Z",
+          "sourceHash": "8ea21323cd3d145a"
+        }
+      }
+    },
+    {
+      "id": "6930491",
+      "mirrors": {
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "ZApvd4vZkf4",
+          "attempts": 0,
+          "updatedAt": "2026-12-30T04:43:54.628Z",
+          "sourceHash": "709499fc436f056b"
+        }
+      }
+    },
+    {
+      "id": "5156174",
+      "mirrors": {
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "OSSL4oR7Dnc",
+          "attempts": 0,
+          "updatedAt": "2026-12-30T04:43:55.135Z",
+          "sourceHash": "247e051b0623f7b1"
+        }
+      }
+    },
+    {
+      "id": "2055402",
+      "mirrors": {
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "ffC7HiRz_z0",
+          "attempts": 0,
+          "updatedAt": "2026-12-30T04:47:25.221Z",
+          "sourceHash": "364832d9de194244"
+        }
+      }
+    },
+    {
+      "id": "4356248",
+      "mirrors": {
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "B8FzNpZH6Fc",
+          "attempts": 0,
+          "updatedAt": "2026-12-30T04:47:25.738Z",
+          "sourceHash": "4e3e21083c1e6450"
+        }
+      }
+    },
+    {
+      "id": "1667204",
+      "mirrors": {
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "GlaVaCswzms",
+          "attempts": 0,
+          "updatedAt": "2026-12-30T04:47:26.248Z",
+          "sourceHash": "3d146400c2263678"
         }
       }
     },
