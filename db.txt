@@ -5464,14 +5464,11 @@
     "created_at": "2026-04-22T11:52:48.473Z",
     "mirrors": {
       "streamtape": {
-        "status": "error",
-        "remoteId": "CVpUrbofjhg",
+        "status": "pending",
+        "remoteId": "MQ1XsdRhhgE",
         "attempts": 2,
-        "updatedAt": "2026-12-30T04:59:58.512Z",
-        "sourceHash": "364832d9de194244",
-        "bytesLoaded": 196,
-        "bytesTotal": 196,
-        "error": "Streamtape no pudo importar el vídeo (error, 196 de 196 bytes)"
+        "updatedAt": "2026-12-30T05:00:03.746Z",
+        "sourceHash": "364832d9de194244"
       }
     }
   },
@@ -5547,14 +5544,11 @@
     "created_at": "2026-04-22T11:58:13.691Z",
     "mirrors": {
       "streamtape": {
-        "status": "error",
-        "remoteId": "Jp69lcFjKj0",
+        "status": "pending",
+        "remoteId": "AVUe0POdw08",
         "attempts": 1,
-        "updatedAt": "2026-12-30T04:59:58.582Z",
-        "sourceHash": "e6328e3cc0380697",
-        "bytesLoaded": 199,
-        "bytesTotal": 199,
-        "error": "Streamtape no pudo importar el vídeo (error, 199 de 199 bytes)"
+        "updatedAt": "2026-12-30T05:00:04.276Z",
+        "sourceHash": "e6328e3cc0380697"
       }
     }
   },
@@ -5574,14 +5568,11 @@
     "created_at": "2026-04-22T11:58:52.287Z",
     "mirrors": {
       "streamtape": {
-        "status": "error",
-        "remoteId": "LKGQOmS8QCg",
+        "status": "pending",
+        "remoteId": "Q1A2v5I4TTs",
         "attempts": 1,
-        "updatedAt": "2026-12-30T04:59:58.746Z",
-        "sourceHash": "eb43c8f1cb9c24bf",
-        "bytesLoaded": 196,
-        "bytesTotal": 196,
-        "error": "Streamtape no pudo importar el vídeo (error, 196 de 196 bytes)"
+        "updatedAt": "2026-12-30T05:00:04.804Z",
+        "sourceHash": "eb43c8f1cb9c24bf"
       }
     }
   },
@@ -5657,7 +5648,16 @@
       "HD",
       "Raky Atmos"
     ],
-    "created_at": "2026-04-22T11:49:06.614Z"
+    "created_at": "2026-04-22T11:49:06.614Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "Mmkvc4nWmwo",
+        "attempts": 0,
+        "updatedAt": "2026-12-30T05:00:05.323Z",
+        "sourceHash": "fc9122e44cbe684e"
+      }
+    }
   },
   {
     "id": "8580045",
