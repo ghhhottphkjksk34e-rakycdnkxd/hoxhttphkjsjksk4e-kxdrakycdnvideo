@@ -5073,14 +5073,11 @@
     "created_at": "2026-04-22T11:12:02.947Z",
     "mirrors": {
       "streamtape": {
-        "status": "error",
-        "remoteId": "N5jbj4aQ8VA",
+        "status": "pending",
+        "remoteId": "ZcbirAP_ugY",
         "attempts": 2,
-        "updatedAt": "2026-12-30T02:20:08.612Z",
-        "sourceHash": "2ce00abfabf5f4b8",
-        "bytesLoaded": 340,
-        "bytesTotal": 340,
-        "error": "Streamtape no pudo importar el vídeo (error, 340 de 340 bytes)"
+        "updatedAt": "2026-12-30T02:20:13.394Z",
+        "sourceHash": "2ce00abfabf5f4b8"
       }
     }
   },
@@ -5156,14 +5153,11 @@
     "created_at": "2026-04-22T11:13:44.657Z",
     "mirrors": {
       "streamtape": {
-        "status": "error",
-        "remoteId": "N3WwLUlKslc",
+        "status": "pending",
+        "remoteId": "E01Pjqmmcbg",
         "attempts": 1,
-        "updatedAt": "2026-12-30T02:20:08.756Z",
-        "sourceHash": "bfba6928909ed029",
-        "bytesLoaded": 196,
-        "bytesTotal": 196,
-        "error": "Streamtape no pudo importar el vídeo (error, 196 de 196 bytes)"
+        "updatedAt": "2026-12-30T02:20:13.911Z",
+        "sourceHash": "bfba6928909ed029"
       }
     }
   },
@@ -5236,7 +5230,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-04-22T11:16:15.083Z"
+    "created_at": "2026-04-22T11:16:15.083Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "KFVcpH2j_Po",
+        "attempts": 0,
+        "updatedAt": "2026-12-30T02:20:14.430Z",
+        "sourceHash": "68bb562e99bd0781"
+      }
+    }
   },
   {
     "id": "7047834",
@@ -5252,7 +5255,16 @@
       "HD",
       "Raky Atmos"
     ],
-    "created_at": "2026-04-22T10:36:23.769Z"
+    "created_at": "2026-04-22T10:36:23.769Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "Pg9uSfVZ518",
+        "attempts": 0,
+        "updatedAt": "2026-12-30T02:20:14.949Z",
+        "sourceHash": "5c9b9a595dd163f7"
+      }
+    }
   },
   {
     "id": "7039472",
