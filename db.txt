@@ -5353,14 +5353,11 @@
     "created_at": "2026-04-22T11:18:07.033Z",
     "mirrors": {
       "streamtape": {
-        "status": "error",
-        "remoteId": "GWghardt1Cg",
+        "status": "pending",
+        "remoteId": "RZIR7gT286A",
         "attempts": 2,
-        "updatedAt": "2026-12-30T04:57:29.715Z",
-        "sourceHash": "9d533b3ab113b664",
-        "bytesLoaded": 196,
-        "bytesTotal": 196,
-        "error": "Streamtape no pudo importar el vídeo (error, 196 de 196 bytes)"
+        "updatedAt": "2026-12-30T04:57:34.179Z",
+        "sourceHash": "9d533b3ab113b664"
       }
     }
   },
@@ -5464,14 +5461,11 @@
     "created_at": "2026-04-22T11:52:48.473Z",
     "mirrors": {
       "streamtape": {
-        "status": "error",
-        "remoteId": "ffC7HiRz_z0",
+        "status": "pending",
+        "remoteId": "CVpUrbofjhg",
         "attempts": 1,
-        "updatedAt": "2026-12-30T04:57:29.875Z",
-        "sourceHash": "364832d9de194244",
-        "bytesLoaded": 196,
-        "bytesTotal": 196,
-        "error": "Streamtape no pudo importar el vídeo (error, 196 de 196 bytes)"
+        "updatedAt": "2026-12-30T04:57:34.687Z",
+        "sourceHash": "364832d9de194244"
       }
     }
   },
@@ -5593,7 +5587,16 @@
       "HD",
       "Raky Atmos"
     ],
-    "created_at": "2026-04-22T10:18:12.654Z"
+    "created_at": "2026-04-22T10:18:12.654Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "R5mdAA-Gw6A",
+        "attempts": 0,
+        "updatedAt": "2026-12-30T04:57:35.205Z",
+        "sourceHash": "e1730012b0c2ba26"
+      }
+    }
   },
   {
     "id": "1673079",
@@ -5609,7 +5612,16 @@
       "HD",
       "Raky Atmos"
     ],
-    "created_at": "2026-04-22T10:36:51.050Z"
+    "created_at": "2026-04-22T10:36:51.050Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "AU5-m8L7Vas",
+        "attempts": 0,
+        "updatedAt": "2026-12-30T04:57:35.714Z",
+        "sourceHash": "0e53c9baf86fd61d"
+      }
+    }
   },
   {
     "id": "5475327",
