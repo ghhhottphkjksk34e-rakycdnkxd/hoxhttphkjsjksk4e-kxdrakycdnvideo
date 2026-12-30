@@ -5353,14 +5353,11 @@
     "created_at": "2026-04-22T11:18:07.033Z",
     "mirrors": {
       "streamtape": {
-        "status": "error",
-        "remoteId": "GWghardt1Cg",
+        "status": "pending",
+        "remoteId": "CP60-lagt7M",
         "attempts": 2,
-        "updatedAt": "2026-12-30T04:54:56.577Z",
-        "sourceHash": "9d533b3ab113b664",
-        "bytesLoaded": 196,
-        "bytesTotal": 196,
-        "error": "Streamtape no pudo importar el vídeo (error, 196 de 196 bytes)"
+        "updatedAt": "2026-12-30T04:55:01.763Z",
+        "sourceHash": "9d533b3ab113b664"
       }
     }
   },
@@ -5464,14 +5461,11 @@
     "created_at": "2026-04-22T11:52:48.473Z",
     "mirrors": {
       "streamtape": {
-        "status": "error",
-        "remoteId": "ffC7HiRz_z0",
+        "status": "pending",
+        "remoteId": "eHSlSYVHMCE",
         "attempts": 1,
-        "updatedAt": "2026-12-30T04:54:56.732Z",
-        "sourceHash": "364832d9de194244",
-        "bytesLoaded": 196,
-        "bytesTotal": 196,
-        "error": "Streamtape no pudo importar el vídeo (error, 196 de 196 bytes)"
+        "updatedAt": "2026-12-30T04:55:02.284Z",
+        "sourceHash": "364832d9de194244"
       }
     }
   },
@@ -5544,7 +5538,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-04-22T11:58:13.691Z"
+    "created_at": "2026-04-22T11:58:13.691Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "Jp69lcFjKj0",
+        "attempts": 0,
+        "updatedAt": "2026-12-30T04:55:02.809Z",
+        "sourceHash": "e6328e3cc0380697"
+      }
+    }
   },
   {
     "id": "4296089",
@@ -5559,7 +5562,16 @@
     "tags": [
       "HD"
     ],
-    "created_at": "2026-04-22T11:58:52.287Z"
+    "created_at": "2026-04-22T11:58:52.287Z",
+    "mirrors": {
+      "streamtape": {
+        "status": "pending",
+        "remoteId": "LKGQOmS8QCg",
+        "attempts": 0,
+        "updatedAt": "2026-12-30T04:55:03.322Z",
+        "sourceHash": "eb43c8f1cb9c24bf"
+      }
+    }
   },
   {
     "id": "3158743",
