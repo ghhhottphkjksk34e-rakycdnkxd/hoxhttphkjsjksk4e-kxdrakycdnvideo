@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T10:34:18.400Z",
+  "actualizado": "2026-12-30T12:20:06.602Z",
   "copias": [
     {
       "id": "497646",
@@ -3537,11 +3537,15 @@
       "id": "3388107",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "P_iOVS3iNX0",
           "attempts": 0,
-          "updatedAt": "2026-12-30T10:29:10.531Z",
-          "sourceHash": "d8503cb7525e2ba0"
+          "updatedAt": "2026-12-30T10:34:17.910Z",
+          "sourceHash": "d8503cb7525e2ba0",
+          "bytesLoaded": 265793871,
+          "bytesTotal": 265793871,
+          "fileId": "vBvYGBvVm2h4k9j",
+          "embed": "https://streamtape.com/e/vBvYGBvVm2h4k9j/"
         }
       }
     },
@@ -3549,11 +3553,15 @@
       "id": "3451031",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "epKLImEsC1o",
           "attempts": 0,
-          "updatedAt": "2026-12-30T10:29:11.038Z",
-          "sourceHash": "0eacbfb52881dbad"
+          "updatedAt": "2026-12-30T10:34:18.017Z",
+          "sourceHash": "0eacbfb52881dbad",
+          "bytesLoaded": 407393961,
+          "bytesTotal": 407393961,
+          "fileId": "BYvr0expMZSyO01",
+          "embed": "https://streamtape.com/e/BYvr0expMZSyO01/"
         }
       }
     },
@@ -3562,9 +3570,9 @@
       "mirrors": {
         "streamtape": {
           "status": "pending",
-          "remoteId": "eLOMhqaVsWE",
-          "attempts": 0,
-          "updatedAt": "2026-12-30T10:29:11.556Z",
+          "remoteId": "UTT1u6Pafwc",
+          "attempts": 1,
+          "updatedAt": "2026-12-30T10:34:22.434Z",
           "sourceHash": "1f78a4691d6aff71"
         }
       }
@@ -3573,11 +3581,15 @@
       "id": "110471",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "ApEcVSC2wBQ",
           "attempts": 0,
-          "updatedAt": "2026-12-30T10:29:12.063Z",
-          "sourceHash": "bd2d2a809785a5e5"
+          "updatedAt": "2026-12-30T10:34:18.231Z",
+          "sourceHash": "bd2d2a809785a5e5",
+          "bytesLoaded": 283706328,
+          "bytesTotal": 283706328,
+          "fileId": "0JKp1zAz8Ku06p",
+          "embed": "https://streamtape.com/e/0JKp1zAz8Ku06p/"
         }
       }
     },
@@ -3585,11 +3597,15 @@
       "id": "8850134",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "DDb1tzzbw3Y",
           "attempts": 0,
-          "updatedAt": "2026-12-30T10:32:11.645Z",
-          "sourceHash": "175c54fc255710ba"
+          "updatedAt": "2026-12-30T10:34:18.199Z",
+          "sourceHash": "175c54fc255710ba",
+          "bytesLoaded": 93542645,
+          "bytesTotal": 93542645,
+          "fileId": "94gb0BLeaVtaGWm",
+          "embed": "https://streamtape.com/e/94gb0BLeaVtaGWm/"
         }
       }
     },
@@ -3597,11 +3613,15 @@
       "id": "3588632",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "TwcsYWV5u_k",
           "attempts": 0,
-          "updatedAt": "2026-12-30T10:32:12.169Z",
-          "sourceHash": "e12045bdb71c0dbc"
+          "updatedAt": "2026-12-30T10:34:18.043Z",
+          "sourceHash": "e12045bdb71c0dbc",
+          "bytesLoaded": 247696439,
+          "bytesTotal": 247696439,
+          "fileId": "ZDqWxd81qdtgvg",
+          "embed": "https://streamtape.com/e/ZDqWxd81qdtgvg/"
         }
       }
     },
@@ -3610,9 +3630,9 @@
       "mirrors": {
         "streamtape": {
           "status": "pending",
-          "remoteId": "dvC3BkHgbaM",
-          "attempts": 0,
-          "updatedAt": "2026-12-30T10:32:12.675Z",
+          "remoteId": "Aiw4iL7Lz2U",
+          "attempts": 1,
+          "updatedAt": "2026-12-30T10:34:22.938Z",
           "sourceHash": "4e65eabec8f088c3"
         }
       }
@@ -3622,10 +3642,22 @@
       "mirrors": {
         "streamtape": {
           "status": "pending",
-          "remoteId": "I20FQ-OnLI8",
-          "attempts": 0,
-          "updatedAt": "2026-12-30T10:32:13.184Z",
+          "remoteId": "S4oPj2Ny_LY",
+          "attempts": 1,
+          "updatedAt": "2026-12-30T10:34:23.446Z",
           "sourceHash": "4e65eabec8f088c3"
+        }
+      }
+    },
+    {
+      "id": "4044365",
+      "mirrors": {
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "HTuRDDQXDUg",
+          "attempts": 0,
+          "updatedAt": "2026-12-30T10:34:23.961Z",
+          "sourceHash": "6a644fd4431b59c8"
         }
       }
     },
