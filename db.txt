@@ -5073,11 +5073,14 @@
     "created_at": "2026-04-22T11:12:02.947Z",
     "mirrors": {
       "streamtape": {
-        "status": "pending",
+        "status": "error",
         "remoteId": "ZcbirAP_ugY",
-        "attempts": 2,
-        "updatedAt": "2026-12-30T02:20:13.394Z",
-        "sourceHash": "2ce00abfabf5f4b8"
+        "attempts": 3,
+        "updatedAt": "2026-12-30T04:19:59.517Z",
+        "sourceHash": "2ce00abfabf5f4b8",
+        "bytesLoaded": 340,
+        "bytesTotal": 340,
+        "error": "Streamtape no pudo importar el vídeo (error, 340 de 340 bytes)"
       }
     }
   },
@@ -5153,11 +5156,14 @@
     "created_at": "2026-04-22T11:13:44.657Z",
     "mirrors": {
       "streamtape": {
-        "status": "pending",
+        "status": "error",
         "remoteId": "E01Pjqmmcbg",
-        "attempts": 1,
-        "updatedAt": "2026-12-30T02:20:13.911Z",
-        "sourceHash": "bfba6928909ed029"
+        "attempts": 2,
+        "updatedAt": "2026-12-30T04:19:59.623Z",
+        "sourceHash": "bfba6928909ed029",
+        "bytesLoaded": 196,
+        "bytesTotal": 196,
+        "error": "Streamtape no pudo importar el vídeo (error, 196 de 196 bytes)"
       }
     }
   },
@@ -5233,11 +5239,15 @@
     "created_at": "2026-04-22T11:16:15.083Z",
     "mirrors": {
       "streamtape": {
-        "status": "pending",
+        "status": "ready",
         "remoteId": "KFVcpH2j_Po",
         "attempts": 0,
-        "updatedAt": "2026-12-30T02:20:14.430Z",
-        "sourceHash": "68bb562e99bd0781"
+        "updatedAt": "2026-12-30T04:19:59.829Z",
+        "sourceHash": "68bb562e99bd0781",
+        "bytesLoaded": 0,
+        "bytesTotal": 0,
+        "fileId": "qZj7LWbK0jfz09M",
+        "embed": "https://streamtape.com/e/qZj7LWbK0jfz09M/"
       }
     }
   },
@@ -5258,11 +5268,15 @@
     "created_at": "2026-04-22T10:36:23.769Z",
     "mirrors": {
       "streamtape": {
-        "status": "pending",
+        "status": "ready",
         "remoteId": "Pg9uSfVZ518",
         "attempts": 0,
-        "updatedAt": "2026-12-30T02:20:14.949Z",
-        "sourceHash": "5c9b9a595dd163f7"
+        "updatedAt": "2026-12-30T04:19:59.818Z",
+        "sourceHash": "5c9b9a595dd163f7",
+        "bytesLoaded": 0,
+        "bytesTotal": 0,
+        "fileId": "p8XWy0rP42UrgKR",
+        "embed": "https://streamtape.com/e/p8XWy0rP42UrgKR/"
       }
     }
   },
