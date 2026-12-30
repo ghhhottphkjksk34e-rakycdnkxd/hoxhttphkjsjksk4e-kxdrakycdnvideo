@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T12:20:06.602Z",
+  "actualizado": "2026-12-30T14:20:06.817Z",
   "copias": [
     {
       "id": "497646",
@@ -3570,9 +3570,9 @@
       "mirrors": {
         "streamtape": {
           "status": "pending",
-          "remoteId": "UTT1u6Pafwc",
-          "attempts": 1,
-          "updatedAt": "2026-12-30T10:34:22.434Z",
+          "remoteId": "TMgOHlpnt3U",
+          "attempts": 2,
+          "updatedAt": "2026-12-30T12:20:10.991Z",
           "sourceHash": "1f78a4691d6aff71"
         }
       }
@@ -3630,9 +3630,9 @@
       "mirrors": {
         "streamtape": {
           "status": "pending",
-          "remoteId": "Aiw4iL7Lz2U",
-          "attempts": 1,
-          "updatedAt": "2026-12-30T10:34:22.938Z",
+          "remoteId": "KNpz4S6turA",
+          "attempts": 2,
+          "updatedAt": "2026-12-30T12:20:11.509Z",
           "sourceHash": "4e65eabec8f088c3"
         }
       }
@@ -3642,9 +3642,9 @@
       "mirrors": {
         "streamtape": {
           "status": "pending",
-          "remoteId": "S4oPj2Ny_LY",
-          "attempts": 1,
-          "updatedAt": "2026-12-30T10:34:23.446Z",
+          "remoteId": "CGWKoAGLyTI",
+          "attempts": 2,
+          "updatedAt": "2026-12-30T12:20:12.026Z",
           "sourceHash": "4e65eabec8f088c3"
         }
       }
@@ -3653,11 +3653,27 @@
       "id": "4044365",
       "mirrors": {
         "streamtape": {
-          "status": "pending",
+          "status": "ready",
           "remoteId": "HTuRDDQXDUg",
           "attempts": 0,
-          "updatedAt": "2026-12-30T10:34:23.961Z",
-          "sourceHash": "6a644fd4431b59c8"
+          "updatedAt": "2026-12-30T12:20:06.503Z",
+          "sourceHash": "6a644fd4431b59c8",
+          "bytesLoaded": 0,
+          "bytesTotal": 0,
+          "fileId": "GQGQjXoL3Kf1bRX",
+          "embed": "https://streamtape.com/e/GQGQjXoL3Kf1bRX/"
+        }
+      }
+    },
+    {
+      "id": "3070927",
+      "mirrors": {
+        "streamtape": {
+          "status": "pending",
+          "remoteId": "K7Fw3LqybXs",
+          "attempts": 0,
+          "updatedAt": "2026-12-30T12:20:12.532Z",
+          "sourceHash": "c80f81edcd2d17e3"
         }
       }
     },
